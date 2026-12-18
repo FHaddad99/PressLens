@@ -1,0 +1,14 @@
+{
+  "archive_manifest_checks": {
+    "application": 196,
+    "scientific_closure": 7
+  },
+  "installed_site_files": 146,
+  "http_payload_hashes_verified": 146,
+  "frontend_files_byte_exact": 7,
+  "javascript_syntax_checks": 4,
+  "invalid_archive_rejected": true,
+  "actual_browser_navigation_tested": false,
+  "public_deployment": false,
+  "scientific_dependency_closure": false
+}

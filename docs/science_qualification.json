@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PASS_R61B_BOUNDED_HISTORICAL_SOURCE_CONSOLIDATION",
+  "native_libraries_built": 4,
+  "native_cpp_sources": 5,
+  "private_asset_pins": 5,
+  "smoke_match": 1996435,
+  "smoke_candidates": 16,
+  "exact_prediction_parity": 16,
+  "max_prediction_difference_pp": 0,
+  "unit_tests_passed": 6,
+  "python": "3.13.5",
+  "platform": "Linux",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "scope": "Existing environment, isolated code/runtime directory; fresh native compile, external private assets and source archive. Not clean dependency install or full reproduction."
+}

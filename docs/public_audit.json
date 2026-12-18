@@ -1,0 +1,14 @@
+{
+  "original_manifest_payloads": 72,
+  "unit_tests": 6,
+  "javascript_syntax_files": 4,
+  "native_libraries_built": 4,
+  "private_inputs_bundled": false,
+  "effective_license": false,
+  "hosted_ci_run": false,
+  "clean_environment_install": false,
+  "public_release": false,
+  "guard_scope": "file types, size, UTF-8, selected credential patterns, private path and JSON allowlist; not semantic or legal review",
+  "tracked_tree_pass": true,
+  "injected_private_file_rejected": true
+}

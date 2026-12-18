@@ -1,0 +1,23 @@
+# Canonical R21B dashboard adaptation
+
+The original viewer’s Player Analytics link targets `PressLens_R21B_Player_Analytics.html`. The recovered R1 reference file is 205,219 bytes and matches SHA-256 `b9574dc972e078bd8f493549b740ac94380ee45ca4311ef01aae24af91560afd` in the R21B integrated continuation manifest. The release serves the original at `/reference/PressLens_R21B_Player_Analytics.html` for comparison.
+
+## Preserved canonical interface
+
+The original dashboard provides a framework selector, defending phase and team filters, broad positional group and exact role filters, a minimum certified exposure filter, metric selection, a reset control, and a sortable player leaderboard. Its profile presents four mechanical and danger-weighted average/cumulative SAE tiles. Canonical benchmarking uses competition rank and midrank percentiles within broad or exact positional cohorts. Its phase section renders certified exposure and average SAE as signed bars. Two interactive scatterplots show absolute suppression against outperformance, and mechanical against danger-weighted SAE. Bubble size represents certified exposure and the charts retain their hover, click, and keyboard interactions. The original has links to the viewer and selected player, and describes tactical sequences as pending.
+
+## Necessary changes
+
+- The original style block and chart architecture are reused directly. The embedded single-match rows and positional lookup are supplied from the verified development population through one compressed payload. Filter pools and selected-player lookups are indexed by match, framework and phase.
+- The dashboard adds a match scope and a support scope using the original control styling. In the all-match view, eligible appearances are pooled by stable player ID after team and role filters. APP and EPP add as integrated quantities. Averages divide their integrated values by certified exposure. Position and team changes remain visible on the underlying appearances. An ambiguous pooled role has an unavailable exact-role rank.
+- The original selected-player panel includes a compact disclosure for the requested match appearance, tactical replay and computational evidence links. Replays use authenticated keys and their certified frame bounds. Original scientific measures, phase boundaries and interrupted-edge rules come from the frozen registry and context sources.
+- A shared top-left Home link is served by the same navigation script on both interfaces. A small top inset keeps it clear of viewer headings and narrow dashboard headings. The launcher injects the two navigation assets when serving the viewer HTML. Qualified viewer HTML and JavaScript and the match-selector document match the rollback file hashes.
+- Each match opens with the leaderboard sorted in descending Average SAE order. The ranking control remains available for other metrics within that match.
+- The Comparative Defensive Profile integrates archived diagnostics on the certified 0.1 s intervals. Each metric uses the mean of the two finite endpoints, with independent denominators for missing evidence. All-match averages sum the player’s measured time across appearances. Percentiles compare per-player averages using the selected reference group with half credit for ties. Teammate comparisons use shared match and defending-team appearances.
+- Dashboard links retain the viewer’s stable player IDs, match, exact source key and supported framework. Browser history can retain live playback and selection. The fallback restores observable viewer state using its original controls. The navigation bridge selects the default when Chromium restores either of two canonical viewer filters without a selected option. It restores action-only playback when the selected action is available through the existing library. Direct tactical links open a bounded replay and pause at its endpoint.
+
+## Availability
+
+Native and matched temporal support are separate views. Unsupported rows are unavailable. Model-term evidence is limited to the genuine archived examples. The R4.4C.2 registry excludes tactical sequences for 2011166. The viewer can still open that match and its available explanations. Match-independent player performance is outside the scope of this development sample.
+
+Passing-lane proximity uses the archived restricted segment and the reference match’s original stored value. Defensive coverage averages the fraction of robustly restricted scenarios involving the player. Interception reachability has verified trajectory denominators for the reference match. The independent release check reconciles each profile’s expected PP and certified interval count to the published dashboard rows.
